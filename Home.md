@@ -5,3 +5,4 @@ backend
 
 frontend
 - [create chat room, get chat room list](https://github.com/cocobabb/chatting/wiki/%5Bfe%5Dcreate-chat-room,-get-chat-room-list)
+- (https://github.com/cocobabb/chatting/wiki/%5Bfe%5D-create-a-chat-and-get-live%E2%80%90chat%E2%80%90mesaage)
