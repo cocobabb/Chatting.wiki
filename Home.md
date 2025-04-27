@@ -5,7 +5,7 @@
 # completed function
 
 backend 
-- [Create chat room and get chat room list](https://github.com/cocobabb/chatting/wiki/%5Bbe%5D-create-chat-room,-get-chat-room-list)
+- [Create chat room and get chat room list](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-Create-a-chat-room-and-get-chat-room-list)
 - [Create a chat and save to Cluster of MongoDB Atlas](https://github.com/cocobabb/chatting/wiki/%5Bbe%5D-Create-a-chat-and-save-to-Cluster-of-MongoDB-Atlas)
 
 frontend
