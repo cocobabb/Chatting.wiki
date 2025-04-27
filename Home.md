@@ -9,5 +9,5 @@ backend
 - [Create a chat and save to Cluster of MongoDB Atlas](https://github.com/cocobabb/chatting/wiki/%5Bbe%5D-Create-a-chat-and-save-to-Cluster-of-MongoDB-Atlas)
 
 frontend
-- [Create a chat room and get chat room list](https://github.com/cocobabb/chatting/wiki/%5Bfe%5Dcreate-chat-room,-get-chat-room-list)
+- [Create a chat room and get chat room list](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5DCreate-a-chat-room-and-get-chat-room-list)
 - [Create a chat and get live‐chat‐mesaage](https://github.com/cocobabb/chatting/wiki/%5Bfe%5D-create-a-chat-and-get-live%E2%80%90chat%E2%80%90mesaage)
