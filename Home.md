@@ -1,3 +1,7 @@
+# Plan
+[Initial plan](https://github.com/cocobabb/chatting/wiki/Plan)
+
+
 # completed function
 
 backend 
