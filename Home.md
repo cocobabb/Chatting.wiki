@@ -2,7 +2,7 @@
 [Initial plan](https://github.com/cocobabb/chatting/wiki/Plan)
 
 
-# completed function
+# completed function(simple version)
 
 backend 
 - [Create chat room and get chat room list](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-Create-a-chat-room-and-get-chat-room-list)
