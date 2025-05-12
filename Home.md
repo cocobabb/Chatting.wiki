@@ -21,7 +21,7 @@ frontend
 backend
 - [Sign up](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-Sign-up)
 - [Login](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-Login)
-- [Get chat room list]()
+- [Get chat room list](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-Get-chat-room-list)
 - [Get chat messages](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-Get-chat-messages)
 
 frontend
