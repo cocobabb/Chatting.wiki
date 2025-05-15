@@ -5,7 +5,7 @@
 
 
 ## 해결
-쿼리 스트링을 통한 데이터 필터링
+쿼리 스트링으로 데이터 필터링
 ![스크린샷 2025-05-13 031716](https://github.com/user-attachments/assets/e71b0b0b-cdc5-4c9f-b5e3-36a0d5e58f80)
 ![스크린샷 2025-05-13 031617](https://github.com/user-attachments/assets/9f667ad4-932a-4dc4-8bb9-32f7379ae047)
 
