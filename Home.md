@@ -28,5 +28,4 @@ frontend
 - [Login](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Login) ➡️ [Modified Login](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Modified-Login)
 
 # Trouble Shooting
-backend
 - [Authorization problem about Chat Rooms](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-%E2%80%90-Trouble-shooting-:-Authorization-about-Chat-Rooms)
