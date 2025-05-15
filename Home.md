@@ -26,3 +26,7 @@ backend
 
 frontend
 - [Login](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Login) ➡️ [Modified Login](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Modified-Login)
+
+# Trouble Shooting
+backend
+- [Authorization problem]()
