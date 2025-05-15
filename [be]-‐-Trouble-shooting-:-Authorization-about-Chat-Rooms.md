@@ -1,4 +1,6 @@
+
 ## 문제
+인증만 되면 다른 사용자 채팅방까지 접근 권한을 갖던 문제 해결
 ![스크린샷 2025-05-12 212949](https://github.com/user-attachments/assets/08cb9cbd-1535-4b38-9f3a-8fce04bee2ae)
 
 
