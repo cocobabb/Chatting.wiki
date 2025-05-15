@@ -25,7 +25,7 @@ backend
 - [Get chat messages](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-Get-chat-messages)
 
 frontend
-- [Login](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Login) ➡️ [Modified Login](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Modified-Login)
+- [Login](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Login) ➡️ [Modified Login](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Modified-that-Login-%E2%80%90--Chat-Rooms-logic)
 
 # Trouble Shooting
 - [Authorization problem about Chat Rooms](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-%E2%80%90-Trouble-shooting-:-Authorization-about-Chat-Rooms)
