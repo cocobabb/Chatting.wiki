@@ -29,3 +29,4 @@ frontend
 
 # Trouble Shooting
 - [Authorization problem about Chat Rooms](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-%E2%80%90-Trouble-shooting-:-Authorization-about-Chat-Rooms)
+- [Difference between DB time zone and actual time zone]()
