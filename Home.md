@@ -29,4 +29,4 @@ frontend
 
 # Trouble Shooting
 backend
-- [Authorization problem]()
+- [Authorization problem](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-%E2%80%90-Trouble-shooting-:-Authorization-about-Chat-Rooms)
