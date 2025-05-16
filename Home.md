@@ -27,6 +27,7 @@ backend
 frontend
 - [Login -> Chat Rooms](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Login-%E2%9E%A1%EF%B8%8F-Chat-Rooms) ➡️ [Modified that Login -> Chat Rooms logic](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Modified-that-Login-%E2%9E%A1%EF%B8%8F-Chat-Rooms-logic)
 - [Creat a chat room](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Creat-a-chat-room)
+- [Live Chatting](https://github.com/cocobabb/Chatting/wiki/%5Bfe%5D-Live-chatting)
 
 # Trouble Shooting
 - [Authorization problem about Chat Rooms](https://github.com/cocobabb/Chatting/wiki/%5Bbe%5D-Trouble-shooting-:-Authorization-about-Chat-Rooms)
